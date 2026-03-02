@@ -1,6 +1,6 @@
-# Genesis - WiFi Controlled Robot Car
+# Genesis - WiFi Bot
 
-A wireless robot car project built with ESP8266 that can be controlled over WiFi using HTTP commands.
+A wireless wifi bot project built with ESP8266 that can be controlled over WiFi using HTTP commands.
 
 ## Overview
 
@@ -47,7 +47,7 @@ OUT3, OUT4   ->  Right Motor
 
 1. **Install Arduino IDE** with ESP8266 board support
 2. **Install ESP8266WiFi Library** (usually included)
-3. **⚠️ IMPORTANT: Update WiFi Credentials** in `genesis.ino`:
+3. **IMPORTANT: Update WiFi Credentials** in `genesis.ino`:
    ```cpp
    const char* ssid = "YourWiFiName";
    const char* password = "YourWiFiPassword";
@@ -89,41 +89,4 @@ Send HTTP GET requests to the robot's IP address:
 - ✅ Command echo response
 - ✅ Serial debugging output
 
-## Troubleshooting
 
-**WiFi Connection Issues:**
-- Verify SSID and password
-- Check WiFi signal strength
-- Ensure 2.4GHz network (ESP8266 doesn't support 5GHz)
-
-**Motor Not Moving:**
-- Check wiring connections
-- Verify motor driver power supply
-- Test motors independently
-- Check PWM pin assignments
-
-**No Response to Commands:**
-- Confirm robot IP address
-- Test with ping command
-- Check firewall settings
-- Verify HTTP request format
-
-## Future Enhancements
-
-- Mobile app interface
-- Sensor integration (ultrasonic, camera)
-- Web-based control panel
-- Autonomous navigation
-- Speed feedback control
-
-## Security Note
-
-⚠️ **Never commit your actual WiFi credentials to version control!** Always use placeholder values in your public repositories.
-
-## License
-
-This project is open source. Feel free to modify and improve!
-
-## Author
-
-Created as a foundational robotics project for learning ESP8266 and motor control.
