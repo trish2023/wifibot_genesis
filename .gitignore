@@ -1,0 +1,33 @@
+# Arduino IDE files
+*.hex
+*.elf
+*.map
+*.lst
+
+# Build output
+build/
+*.o
+*.a
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*~
+*.tmp
+*.bak
+*.swp
+
+# Arduino library cache
+libraries/
+
+# ESP8266 specific
+*.bin
+*.bootloader.bin
+*.partitions.bin
